@@ -1,5 +1,5 @@
 ## Over FDND Agency
-FDND Agency is het projecten bureau van FDND. De projecten die we doen bij FDND hosten op GitHub onder een MIT Licentie. Studenten, opdrachtgevers én docenten / coaches werken hier samen aan de projecten.
+FDND Agency is het projectenbureau van FDND. De projecten die we doen bij FDND hosten we op GitHub. Studenten, opdrachtgevers én docenten / coaches werken hier samen aan de projecten.
 
 [Bekijk de projecten](https://github.com/fdnd-agency/)
 
