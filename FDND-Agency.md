@@ -5,7 +5,7 @@ FDND Agency is het projectenbureau van FDND. De projecten die we doen bij FDND h
 
 ## Ambitie
 
-FDND Agency heeft de ambitie om toonaangevende web applicaties op te leveren. Web applicaties die **toegankelijk** zijn, **light weight**, **snel** en **responsive** zijn. Hiermee willen we betekenis en waarde geven aan de projecten voor de opdrachtgevers én een kritisch klankbord zijn voor het vakgebied.
+FDND Agency heeft de ambitie om toonaangevende web applicaties op te leveren. Web applicaties die **toegankelijk**, **light weight**, **snel** en **responsive** zijn. Hiermee willen we betekenis en waarde geven aan de projecten voor de opdrachtgevers én een kritisch klankbord zijn voor het vakgebied.
 
 ## Workflow conventies
 In semester 4 kunnen studenten **stage lopen** bij FDND Agency. Ze krijgen de eindverantwoordelijkheid over één van de projecten.
