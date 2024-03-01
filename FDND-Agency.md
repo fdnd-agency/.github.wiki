@@ -17,6 +17,6 @@ The Boy Scout rule
 
 Commit strategy gitmoji / naming conventions / commit aan issue koppelen
 
-
+Pull requests in English
 
 
