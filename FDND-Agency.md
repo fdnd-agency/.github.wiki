@@ -10,13 +10,19 @@ FDND Agency heeft de ambitie om toonaangevende web applicaties op te leveren. We
 ## Workflow conventies
 In semester 4 kunnen studenten **stage lopen** bij FDND Agency. Ze krijgen de eindverantwoordelijkheid over één van de projecten.
 
-Eén van de conventies die we in semester 4 bij FDND Agency hanteren is; **commit early, push once a day**. 
+**commit early, push once a day**. 
+[explanation][source]
 De afspraak is dat de studenten elke dag een pull request doen naar _fdnd-agency/release-candidate branch_ van hun project. De docenten / co-teachers reviewen de pull requests en waarborgen hiermee de kwaliteit van de projecten.
 
-The Boy Scout rule
+**The Boy Scout rule**
+[explanation][source]
 
-Commit strategy gitmoji / naming conventions / commit aan issue koppelen
+**Commit strategy** 
+gitmoji / naming conventions / connect issues to commits
+[explanation][source]
 
-Pull requests in English
+### Notes
+Pull requests in English. 
+Add to boksa
 
 
