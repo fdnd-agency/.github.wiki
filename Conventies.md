@@ -6,7 +6,7 @@ _"Committing often is very useful. It’s useful to commit every time you write 
 
 [Commit early and often, push once (a day)](https://programmingduck.com/articles/version-control-commit-early-push-once)
 
-De afspraak is dat de ieder lid van een team een elke dag een pull request doet naar de _fdnd-agency/release-candidate branch_ van hun project. De docenten / co-teachers reviewen de pull requests. Teams doen eerst een PR op hun forked repository voordat ze het doorsturen naar FDND Agency. De PR's worden in het engels geschreven.
+De afspraak is dat de ieder lid van een team een elke dag (waarop aan het teamproject wordt gewerkt) een pull request doet naar de _fdnd-agency/release-candidate branch_ van hun project. De docenten / co-teachers reviewen de pull requests. Teams doen eerst een PR op hun forked repository voordat ze het doorsturen naar FDND Agency. De PR's worden in het engels geschreven.
 
 ### The Boy Scout Rule
 _"The Boy Scout Rule advocates for continuous improvement in code quality with each change made. Rather than waiting for designated cleanup periods, developers strive to leave the codebase better than they found it, even if it’s just a small enhancement." _
