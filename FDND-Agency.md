@@ -12,7 +12,7 @@ In [semester 4](https://programma.fdnd.nl/meesterproef) kunnen studenten **stage
 ## Workflow conventies
 
 
-### Commit early, push once a day**. 
+### Commit early, push once a day 
 _"Committing often is very useful. It’s useful to commit every time you write code that you want to keep. You can even use temporary commits with messages such as "wip" (work in progress)."_
 
 [Commit early and often, push once (a day)](https://programmingduck.com/articles/version-control-commit-early-push-once)
