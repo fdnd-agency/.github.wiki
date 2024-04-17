@@ -19,7 +19,7 @@ _"Committing often is very useful. It’s useful to commit every time you write 
 
 De afspraak is dat de studenten elke dag een pull request doen naar de _fdnd-agency/release-candidate branch_ van hun project. De docenten / co-teachers reviewen de pull requests. Teams doen eerst een PR op hun forked repository voordat ze het doorsturen naar FDND Agency. De PR's worden in het engels geschreven.
 
-## The Boy Scout Rule
+### The Boy Scout Rule
 _"The Boy Scout Rule advocates for continuous improvement in code quality with each change made. Rather than waiting for designated cleanup periods, developers strive to leave the codebase better than they found it, even if it’s just a small enhancement." _
 
 [The Boy Scout Rule in Software Development](https://medium.com/@mas-al/the-boy-scout-rule-in-software-development-f94a11c5cfa1)
