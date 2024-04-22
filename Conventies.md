@@ -11,7 +11,7 @@ De afspraak is dat de ieder lid van een team een elke dag (waarop aan het teampr
 ### The Boy Scout Rule
 _"The Boy Scout Rule advocates for continuous improvement in code quality with each change made. Rather than waiting for designated cleanup periods, developers strive to leave the codebase better than they found it, even if it’s just a small enhancement." _
 
-[The Boy Scout Rule in Software Development](https://medium.com/@mas-al/the-boy-scout-rule-in-software-development-f94a11c5cfa1)
+[The Girl / Boy Scout Rule in Software Development](https://medium.com/@mas-al/the-boy-scout-rule-in-software-development-f94a11c5cfa1)
 
 ### Commit strategy
 * [give commits a meaningful message](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/)  
