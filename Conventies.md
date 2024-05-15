@@ -25,12 +25,22 @@ Add to boksa
 
 ## Code conventions
 
+### Algemeen
+
+* Gebruik betekenisvolle namen voor classes, id's, variables en function namen. En gebruik hiervoor altijd Engels!
+
 ### HTML
 
+* Gebruik gestructureerde en semantische HTML.
+* Maak gebruik van ingebouwde features van HTML (bijvoorbeeld de krachtige form validation van formulier elementen).
+* Nest content niet onnodig diep. Voorkom te diepe nesting van section elementen en daarmee gepaarde heading levels. Link waar nodig liever naar een andere url met meer informatie.
 
 
 ### CSS
-
+* Zorg voor logische sections in je stylesheet
+* Werk van generiek naar specifiek
+* Maak zoveel mogelijk gebruik van de [cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade) en [inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/Inheritance), en gebruik utility classes om onnodig herhaling van code te voorkomen (DRY)
+* Maak slim gebruik van [custom properties](https://techhub.iodigital.com/articles/going-beyond-constants-with-custom-properties) voor nettere code
 
 
 ### JavaScript
