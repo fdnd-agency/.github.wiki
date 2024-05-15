@@ -48,7 +48,7 @@ Add to boksa
 * Gebruik een vaste indeling van code per [scope](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/README.md) en maak daarbij gebruik van het JavaScript principe [hoisting](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/ch5.md#when-can-i-use-a-variable):
 
 ```javascript
-// 1. declare all variable for the specific scope
+// 1. declare all variables for the specific scope
 
 
 
