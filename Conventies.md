@@ -22,3 +22,21 @@ _"The Boy Scout Rule advocates for continuous improvement in code quality with e
 ### ToDo
 Add to boksa
 -->
+
+## Code conventions
+
+### HTML
+
+
+
+### CSS
+
+
+
+### JavaScript
+
+
+
+### SvelteKit
+
+
