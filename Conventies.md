@@ -31,10 +31,9 @@ Add to boksa
 * Gebruik altijd Engels in naamgeving!
 
 ### HTML
-
 * Gebruik gestructureerde en semantische HTML
-* Maak gebruik van ingebouwde features van HTML (bijvoorbeeld de krachtige form validation van formulier elementen)
 * Nest content niet onnodig diep. Voorkom te diepe nesting van section elementen en daarmee gepaarde heading levels. Link waar nodig liever naar een andere url met meer informatie
+* Maak gebruik van ingebouwde features van HTML (bijvoorbeeld de krachtige form validation van formulier elementen)
 
 
 ### CSS
@@ -42,10 +41,26 @@ Add to boksa
 * Werk van generiek naar specifiek
 * Maak zoveel mogelijk gebruik van de [cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade) en [inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/Inheritance), en gebruik utility classes om onnodig herhaling van code te voorkomen (DRY)
 * Maak slim gebruik van [custom properties](https://techhub.iodigital.com/articles/going-beyond-constants-with-custom-properties) voor nettere code
+* gebruik kebab-case voor de naamgeving van classes en id's
 
 
 ### JavaScript
+* Gebruik een vaste indeling van code per [scope](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/README.md) en maak daarbij gebruik van het JavaScript principe [hoisting](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/ch5.md#when-can-i-use-a-variable):
 
+```javascript
+// 1. declare all variable for the specific scope
+
+
+
+// 2. all code logic
+
+
+
+// 3. function declarations 
+
+```
+
+* gebruik camelCase voor de naamgeving van bindings (variables & function declarations)
 
 
 ### SvelteKit
