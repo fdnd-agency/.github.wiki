@@ -18,6 +18,11 @@ _"The Boy Scout Rule advocates for continuous improvement in code quality with e
 * [link commits to issues](https://medium.com/@abedmaatalla/how-to-link-github-commits-branches-to-github-issues-7afadef13971)  
 * [use gitmoji in commit messages](https://gitmoji.dev/)  
 
+### Write a good README.md
+_"Have you ever wondered what makes a good README? The kind that stands out, draws you in, and most importantly, helps you understand the project?"_
+
+[How to write a perfect readme for your GitHub project](https://dev.to/mfts/how-to-write-a-perfect-readme-for-your-github-project-59f2)
+
 <!--
 ### ToDo
 Add to boksa
