@@ -41,33 +41,39 @@ Add to boksa
 * Schrijf je classes, ids, functienamen en variabelen uit, je hoeft geen afkortingen te gebruiken, daar zijn minifiers voor.
 
 ```css
-/* header trigger beschrijft wat het element doet ✅, de --primary color var naam is beschrijvend ✅ */
+/* ✅ header-trigger beschrijft wat het element doet */
+/* ✅ de --primary-color var naam is beschrijvend */
 .header-trigger {
   --primary-color: hotpink;
 }
-/* button naam is niet beschrijvend, btn kan gewoon voluit geschreven worden voor duidelijkheid ❌, color-1 is geen beschrijvende css var naam ❌, kleur-2 is niet beschrijvend en niet in het Engels ❌ */
+/* ❌ button naam is niet beschrijvend, btn kan gewoon voluit geschreven worden voor duidelijkheid */
+/* ❌ color-1 is geen beschrijvende css var naam */
+/* ❌ kleur-2 is niet beschrijvend en niet in het Engels */
 .btn-1 {
   --color-1: hotpink;
   --kleur-2: hotpink;
 }
 ``` 
 ```html
-<!-- id en class name gebruiken kebab case en beschrijven wat het element doet ✅ -->
+<!-- ✅ id en class name gebruiken kebab case en beschrijven wat het element doet -->
 <form id="contact-form" class="contact-form"></form>
-<!-- camelCasing in class en id naam ❌, my form is geen beschrijvende class ❌ -->
+<!-- ❌ camelCasing in class en id naam, in HTML gebruiken we kebabcase -->
+<!-- ❌ my form is geen beschrijvende class  -->
 <form id="contactForm" class="myForm"></form>
-<!-- wees consistent in het aanhouden van naming practices, hier wordt BEM toegepast op button--secondary maar niet op button-primary ❌ -->
+<!-- ❌ wees consistent in het aanhouden van naming practices (.button-primary en .button--secondary) -->
 <button class="button-primary">Submit</button>
 <button class="button--secondary">Submit</button>
 ``` 
 ```js
-// ✅
-const initHeader = () => {} // moderne functie notering ✅, camelCase ✅, beschrijvende naam ✅
-// ❌ 
-MyFunction() {} // PascalCase ❌
-var initHeader = () => {} // var ❌, gebruik const of let
+// ✅ moderne functie notering
+// ✅ camelCase
+// ✅ beschrijvende naam
+const initHeader = () => {} 
+// ❌ PascalCase
+MyFunction() {} // 
+// ❌ gebruik van var, gebruik const of let
+var initHeader = () => {} 
 ``` 
-
 
 
 ### HTML
