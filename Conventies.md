@@ -26,9 +26,11 @@ Bron: [give commits a meaningful message](https://www.freecodecamp.org/news/how-
 
 #### Examples:
 
-`$ git commit -m 'Style the header'`
-`$ git commit -m 'Create animation for subnavigation'`
-`$ git commit -m 'Update read me with GitHub guidelines'`
+```bash
+$ git commit -m 'Style the header'
+$ git commit -m 'Create animation for subnavigation'
+$ git commit -m 'Update read me with GitHub guidelines'
+```
 
 
 ### Commit strategy bronnen
