@@ -63,6 +63,8 @@ Add to boksa
 .header-trigger {
   --primary-color: hotpink;
 }
+```
+```css
 /* ❌ button naam is niet beschrijvend, btn kan gewoon voluit geschreven worden voor duidelijkheid */
 /* ❌ color-1 is geen beschrijvende css var naam */
 /* ❌ kleur-2 is niet beschrijvend en niet in het Engels */
@@ -74,9 +76,13 @@ Add to boksa
 ```html
 <!-- ✅ id en class name gebruiken kebab case en beschrijven wat het element doet -->
 <form id="contact-form" class="contact-form"></form>
+```
+```html
 <!-- ❌ camelCasing in class en id naam, in HTML gebruiken we kebabcase -->
 <!-- ❌ my form is geen beschrijvende class  -->
 <form id="contactForm" class="myForm"></form>
+```
+```html
 <!-- ❌ wees consistent in het aanhouden van naming practices (.button-primary en .button--secondary) -->
 <button class="button-primary">Submit</button>
 <button class="button--secondary">Submit</button>
@@ -86,8 +92,12 @@ Add to boksa
 // ✅ camelCase
 // ✅ beschrijvende naam
 const initHeader = () => {} 
+```
+```js
 // ❌ PascalCase
 MyFunction() {} // 
+```
+```js
 // ❌ gebruik van var, gebruik const of let
 var initHeader = () => {} 
 ``` 
