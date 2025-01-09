@@ -77,13 +77,18 @@ var initHeader = () => {}
 
 
 ### HTML
-* Gebruik gestructureerde en semantische HTML
+* Gebruik gestructureerde en [semantische HTML](https://developer.mozilla.org/en-US/docs/Glossary/Semantics)
 * Nest content niet onnodig diep. Voorkom te diepe nesting van section elementen en daarmee gepaarde heading levels. Link waar nodig liever naar een andere url met meer informatie
 * Maak gebruik van ingebouwde features van HTML (bijvoorbeeld de krachtige form validation van formulier elementen)
+* 1 tab – voor indentation.
+* Dubbele quotes voor attributen
+* [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
 
 
 ### CSS
-* Zorg voor logische secties en volgorde in stylesheets
+* 1 tab – voor indentation.
+* Gebruik single quotes in `content`, volg in CSS selectoren HTML: ✅`[style*="button-"] {}`, ❌`[style*='button-'] {}`
+* Volg waar mogelijk de volgorde van de HTML in je CSS sheet
 * Werk van generiek naar specifiek
 * Maak zoveel mogelijk gebruik van de __[cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade)__ en __[inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/Inheritance)__, en gebruik __utility classes__ om onnodig herhaling van code te voorkomen (DRY)
 * Maak slim gebruik van __[custom properties](https://techhub.iodigital.com/articles/going-beyond-constants-with-custom-properties)__ voor nettere code
@@ -93,6 +98,11 @@ var initHeader = () => {}
 
 
 ### JavaScript
+* Gebruik moderne JavaScript (geen vars, geen jQuery)
+* 1 tab – voor indentation.
+* Single quotes voor strings
+* Geen ongebruikte variabelen of functies
+* Gebruik veel comments
 * Gebruik een vaste indeling van code per [scope](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/README.md) en maak daarbij gebruik van het JavaScript principe [hoisting](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/ch5.md#when-can-i-use-a-variable):
 
 ```javascript
@@ -107,8 +117,6 @@ var initHeader = () => {}
 // 3. function declarations 
 
 ```
-
-* gebruik camelCase voor de naamgeving van bindings (variables & function declarations)
 
 
 ### SvelteKit
