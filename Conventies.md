@@ -22,7 +22,7 @@ _"The Boy Scout Rule advocates for continuous improvement in code quality with e
 
 Bron: [give commits a meaningful message](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/)  
 
-#### Examples:
+**Examples:**  
 
 ```bash
 $ git commit -m 'Style the header'
