@@ -18,6 +18,7 @@ _"The Boy Scout Rule advocates for continuous improvement in code quality with e
 * Capitalization and Punctuation: Capitalize the first word and do *not* end in punctuation. 
 * If using Conventional Commits, remember to use all lowercase.
 * Mood: Use imperative mood in the subject line. Example – `Add fix for dark mode toggle state`. Imperative mood gives the tone you are giving an order or request.
+* Use the Gitmoji commit strategy 😍
 
 Bron: [give commits a meaningful message](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/)  
 
