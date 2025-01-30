@@ -14,7 +14,7 @@ _"The Boy Scout Rule advocates for continuous improvement in code quality with e
 [The Girl / Boy Scout Rule in Software Development](https://medium.com/@mas-al/the-boy-scout-rule-in-software-development-f94a11c5cfa1)
 
 
-### Commits:
+### Commits
 * Capitalization and Punctuation: Capitalize the first word and do *not* end in punctuation. 
 * If using Conventional Commits, remember to use all lowercase.
 * Mood: Use imperative mood in the subject line. Example – `Add fix for dark mode toggle state`. Imperative mood gives the tone you are giving an order or request.
@@ -30,10 +30,19 @@ $ git commit -m 'Update read me with GitHub guidelines'
 ```
 
 
-### Commit strategy bronnen
+#### Commit strategy bronnen
 * [give commits a meaningful message](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/)  
 * [link commits to issues](https://medium.com/@abedmaatalla/how-to-link-github-commits-branches-to-github-issues-7afadef13971)  
 * [use gitmoji in commit messages](https://gitmoji.dev/)  
+
+### Pull Request
+* Write small PR's
+* Review your own PR first
+* Provide context and guidance
+
+#### Bron
+[Helping others review your changes](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/getting-started/helping-others-review-your-changes)
+
 
 ### Write a good README.md
 _"Have you ever wondered what makes a good README? The kind that stands out, draws you in, and most importantly, helps you understand the project?"_
