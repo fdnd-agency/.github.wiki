@@ -144,7 +144,7 @@ var initHeader = () => {}
 
 #### preferred coding style
 
-```javascript
+```js
 // 1. declare all variables for the specific scope
 
 
