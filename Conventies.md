@@ -50,6 +50,40 @@ _"Have you ever wondered what makes a good README? The kind that stands out, dra
 
 [How to write a perfect readme for your GitHub project](https://dev.to/mfts/how-to-write-a-perfect-readme-for-your-github-project-59f2)
 
+### Change log
+
+```md
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+## [Unreleased]
+### Added
+- Feature description
+
+### Changed
+- Modification description
+
+### Fixed
+- Bug fix description
+
+## [1.2.0] - 2024-01-31
+### Added
+- New API endpoint for user authentication.
+- Dark mode support in UI.
+
+### Changed
+- Updated dependencies to the latest versions.
+
+### Fixed
+- Fixed broken navigation on mobile.
+
+## [1.1.0] - 2023-12-15
+### Added
+- Introduced a search bar feature.
+
+```
+
 <!--
 ### ToDo
 Add to boksa
