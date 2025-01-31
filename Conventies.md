@@ -88,7 +88,9 @@ All notable changes to this project will be documented in this file.
 ```
 
 ### Semantic versioning
-
+1. MAJOR version is incremented when you make any breaking change
+2. MINOR version is incremented when you add a new feature/functionality
+3. PATCH version is incremented when you make bug fixes
 ...
 
 
