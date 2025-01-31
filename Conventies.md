@@ -52,6 +52,9 @@ _"Have you ever wondered what makes a good README? The kind that stands out, dra
 
 ### Change log
 
+In the change log (CHANGELOG.md) notable changes in a project are document on a daily basis. Notable changes can; new features, bug fixes, and updates. It helps developers track the project's progress over time. 
+**example**
+
 ```md
 # Changelog
 
