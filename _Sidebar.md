@@ -4,7 +4,7 @@
     - [HTML](https://github.com/fdnd-agency/.github/wiki/HTML-conventions)
     - [CSS](https://github.com/fdnd-agency/.github/wiki/CSS-convention)
     - [JavaScript](https://github.com/fdnd-agency/.github/wiki/JavaScript-conventions)
-    - [SvelteKit](https://github.com/fdnd-agency/.github/wiki/SvelteKit-conventions)
+    - [SvelteKit](https://github.com/fdnd-agency/.github/wiki/SvelteKit-conventions)  
 [About FDND](https://github.com/fdnd-agency/.github/wiki/About-FDND-Agency)
 
 
