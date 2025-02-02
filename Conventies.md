@@ -14,26 +14,29 @@ _"The Boy Scout Rule advocates for continuous improvement in code quality with e
 [The Girl / Boy Scout Rule in Software Development](https://medium.com/@mas-al/the-boy-scout-rule-in-software-development-f94a11c5cfa1)
 
 
-### Commits
-* Capitalization and Punctuation: Capitalize the first word and do *not* end in punctuation. 
-* If using Conventional Commits, remember to use all lowercase.
-* Mood: Use imperative mood in the subject line. Example – `Add fix for dark mode toggle state`. Imperative mood gives the tone you are giving an order or request.
-* Use the Gitmoji commit strategy 😍
-
-Bron: [give commits a meaningful message](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/)  
-
-**Examples:**  
-
-```bash
-$ git commit -m 'Style the header'
-$ git commit -m 'Create animation for subnavigation'
-$ git commit -m 'Update read me with GitHub guidelines'
-```
+### Semantic Versioning and commits
 
 
-#### Commit strategy bronnen
-* [give commits a meaningful message](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/)  
-* [link commits to issues](https://medium.com/@abedmaatalla/how-to-link-github-commits-branches-to-github-issues-7afadef13971)  
+At FDND Agency, because of Semantic Versioning, we use conventional commits.
+Conventional commit is a specification, a set of rules that have to be followed when writing commit messages.
+
+**Examples:**
+* feat: A new feature
+* fix: A bug fix
+* docs: Documentation only changes
+* style: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
+* refactor: A code change that neither fixes a bug nor adds a feature
+* perf: A code change that improves performance
+* test: Adding missing or correcting existing tests
+* chore: Changes to the build process or auxiliary tools and libraries such as documentation generation
+
+Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit strategy as a visual add-on for conventions commits 😍
+
+**Example:**
+feat: A new feature ✨
+
+#### Bronnen
+* [Automating Versioning and Releases Using Semantic Release](https://medium.com/agoda-engineering/automating-versioning-and-releases-using-semantic-release-6ed355ede742) 
 * [use gitmoji in commit messages](https://gitmoji.dev/)  
 
 ### Pull Request
