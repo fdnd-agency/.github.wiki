@@ -1,1 +1,90 @@
-# Workflow conventions
+## The Girl / Boy Scout Rule
+_"The Boy Scout Rule advocates for continuous improvement in code quality with each change made. Rather than waiting for designated cleanup periods, developers strive to leave the codebase better than they found it, even if it’s just a small enhancement."_
+
+[The Girl / Boy Scout Rule in Software Development](https://medium.com/@mas-al/the-boy-scout-rule-in-software-development-f94a11c5cfa1)
+
+## Commit strategy
+
+### Commit early and often, push once a day 
+_"Committing often is very useful. It’s useful to commit every time you write code that you want to keep. You can even use temporary commits with messages such as "wip" (work in progress)."_
+
+[Commit early and often, push once (a day)](https://programmingduck.com/articles/version-control-commit-early-push-once)
+
+**Bron:**  
+At FDND Agency, because of Semantic Versioning, we use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/).
+Conventional commit is a specification, a set of rules that have to be followed when writing commit messages.
+
+**Examples:**
+* feat: A new feature
+* fix: A bug fix
+* docs: Documentation only changes
+* style: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
+* refactor: A code change that neither fixes a bug nor adds a feature
+* perf: A code change that improves performance
+* test: Adding missing or correcting existing tests
+* chore: Changes to the build process or auxiliary tools and libraries such as documentation generation
+
+Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit strategy as a visual add-on for conventions commits 😍
+
+**Example:**
+feat: A new feature ✨
+
+### Bronnen
+* [Automating Versioning and Releases Using Semantic Release](https://medium.com/agoda-engineering/automating-versioning-and-releases-using-semantic-release-6ed355ede742) 
+* [use gitmoji in commit messages](https://gitmoji.dev/)  
+
+## Pull Request
+* Write small PR's
+* Review your own PR first
+* Provide context and guidance
+
+### Bron
+[Helping others review your changes](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/getting-started/helping-others-review-your-changes)
+
+## Write a good README.md
+_"Have you ever wondered what makes a good README? The kind that stands out, draws you in, and most importantly, helps you understand the project?"_
+
+[How to write a perfect readme for your GitHub project](https://dev.to/mfts/how-to-write-a-perfect-readme-for-your-github-project-59f2)
+
+## Change log
+
+In the change log (CHANGELOG.md) notable changes in a project are document on a daily basis. Notable changes can; new features, bug fixes, and updates. It helps developers track the project's progress over time. 
+**example**
+
+```md
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+## [Unreleased]
+### Added
+- Feature description
+
+### Changed
+- Modification description
+
+### Fixed
+- Bug fix description
+
+## [1.2.0] - 2024-01-31
+### Added
+- New API endpoint for user authentication.
+- Dark mode support in UI.
+
+### Changed
+- Updated dependencies to the latest versions.
+
+### Fixed
+- Fixed broken navigation on mobile.
+
+## [1.1.0] - 2023-12-15
+### Added
+- Introduced a search bar feature.
+
+```
+
+## Semantic versioning
+1. MAJOR version is incremented when you make any breaking change
+2. MINOR version is incremented when you add a new feature/functionality
+3. PATCH version is incremented when you make bug fixes
+...
