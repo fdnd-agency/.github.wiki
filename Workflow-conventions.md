@@ -3,6 +3,11 @@ _"The Boy Scout Rule advocates for continuous improvement in code quality with e
 
 [The Girl / Boy Scout Rule in Software Development](https://medium.com/@mas-al/the-boy-scout-rule-in-software-development-f94a11c5cfa1)
 
+## Write a good README.md
+_"Have you ever wondered what makes a good README? The kind that stands out, draws you in, and most importantly, helps you understand the project?"_
+
+[How to write a perfect readme for your GitHub project](https://dev.to/mfts/how-to-write-a-perfect-readme-for-your-github-project-59f2)
+
 ## Commit strategy
 
 ### Commit early and often, push once a day 
@@ -33,6 +38,12 @@ _feat: A new feature ✨_
 * [Automating Versioning and Releases Using Semantic Release](https://medium.com/agoda-engineering/automating-versioning-and-releases-using-semantic-release-6ed355ede742) 
 * [use gitmoji in commit messages](https://gitmoji.dev/)  
 
+## Semantic versioning (🏗️ work in progress)
+1. MAJOR version is incremented when you make any breaking change
+2. MINOR version is incremented when you add a new feature/functionality
+3. PATCH version is incremented when you make bug fixes
+
+
 ## Pull Request
 * Write small PR's
 * Review your own PR first
@@ -40,11 +51,6 @@ _feat: A new feature ✨_
 
 ### Bron
 [Helping others review your changes](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/getting-started/helping-others-review-your-changes)
-
-## Write a good README.md
-_"Have you ever wondered what makes a good README? The kind that stands out, draws you in, and most importantly, helps you understand the project?"_
-
-[How to write a perfect readme for your GitHub project](https://dev.to/mfts/how-to-write-a-perfect-readme-for-your-github-project-59f2)
 
 ## Change log
 
@@ -83,8 +89,3 @@ All notable changes to this project will be documented in this file.
 
 ```
 
-## Semantic versioning
-1. MAJOR version is incremented when you make any breaking change
-2. MINOR version is incremented when you add a new feature/functionality
-3. PATCH version is incremented when you make bug fixes
-...
