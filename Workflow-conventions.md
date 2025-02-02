@@ -19,11 +19,12 @@ _"Committing often is very useful. It’s useful to commit every time you write 
 At FDND Agency, because of Semantic Versioning, we use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/).
 Conventional commit is a specification, a set of rules that have to be followed when writing commit messages.
 
-**Examples:**
+**Examples:**  
 `feat: A new feature`  
 `fix: A bug fix`  
 `docs: Documentation only changes`  
-`style: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)`  
+`style: Changes that do not affect the meaning of the code 
+(white-space, formatting, missing semi-colons, etc)`  
 `refactor: A code change that neither fixes a bug nor adds a feature`  
 `perf: A code change that improves performance`  
 `test: Adding missing or correcting existing tests`  
