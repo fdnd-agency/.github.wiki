@@ -31,8 +31,8 @@ Conventional commit is a specification, a set of rules that have to be followed 
 
 Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit strategy as a visual add-on for conventions commits 😍
 
-**Example:**. 
-_feat: A new feature ✨_
+**Example:**   
+`feat: A new feature ✨`
 
 ### Bronnen
 * [Automating Versioning and Releases Using Semantic Release](https://medium.com/agoda-engineering/automating-versioning-and-releases-using-semantic-release-6ed355ede742) 
