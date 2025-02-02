@@ -14,10 +14,9 @@ _"The Boy Scout Rule advocates for continuous improvement in code quality with e
 [The Girl / Boy Scout Rule in Software Development](https://medium.com/@mas-al/the-boy-scout-rule-in-software-development-f94a11c5cfa1)
 
 
-### Semantic Versioning and commits
+### Commit strategy
 
-
-At FDND Agency, because of Semantic Versioning, we use conventional commits.
+At FDND Agency, because of Semantic Versioning, we use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/).
 Conventional commit is a specification, a set of rules that have to be followed when writing commit messages.
 
 **Examples:**
