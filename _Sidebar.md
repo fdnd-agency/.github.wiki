@@ -1,4 +1,4 @@
-[FDND Conventions](https://github.com/fdnd-agency/.github/wiki/Conventies)
+[FDND Conventions](https://github.com/fdnd-agency/.github/wiki/Conventions)
   - [Workflow](https://github.com/fdnd-agency/.github/wiki/Workflow-conventions)
   - [Code](https://github.com/fdnd-agency/.github/wiki/Code-conventions)
     - [HTML](https://github.com/fdnd-agency/.github/wiki/HTML-conventions)
