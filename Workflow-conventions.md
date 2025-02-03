@@ -54,7 +54,7 @@ Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit
 
 ## Change log
 
-In the change log (CHANGELOG.md) notable changes in a project are document on a daily basis. Notable changes can; new features, bug fixes, and updates. It helps developers track the project's progress over time. 
+In the change log (CHANGELOG.md) notable changes in a project are documented on a daily basis. Notable changes can be; new features, bug fixes, and updates. It helps developers track the project's progress over time. 
 **example**
 
 ```md
