@@ -1,6 +1,6 @@
 ## Algemene CSS conventions
 * 1 tab – voor indentation.
-* Gebruik single quotes in `content`, volg in CSS selectoren de HTML: 
+* Gebruik single quotes in `content`: 
 ```html
 ✅`[style*="button-"] {}`  
 ❌`[style*='button-'] {}`  
