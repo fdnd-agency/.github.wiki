@@ -8,7 +8,7 @@
 
 ## Custom properties
 
-### Pseudo-Private Customproperties
+### Pseudo-Private Custom Properties
 Maak slim gebruik van __[pseudo-private custom properties](https://lea.verou.me/blog/2021/10/custom-properties-with-defaults/)__ voor compactere en moduliare code.
 
 **Voorbeeld:**  
