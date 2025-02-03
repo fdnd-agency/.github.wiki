@@ -78,3 +78,4 @@ Door met custom properties variaties in hue en satuaration te definiëren, krijg
 ```
 
 ## Responsive
+* gebruik __[container queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries)__ voor __width-based breakpoints__, gebruik __[media queries](https://css-tricks.com/a-complete-guide-to-css-media-queries/)__ voor de rest (type, user-preferences, color, etc)
