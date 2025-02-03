@@ -1,6 +1,8 @@
 ## Algemene CSS conventions
 * 1 tab – voor indentation.
-* Gebruik single quotes in `content`, volg in CSS selectoren HTML: ✅`[style*="button-"] {}`, ❌`[style*='button-'] {}`
+* Gebruik single quotes in `content`, volg in CSS selectoren de HTML: 
+✅`[style*="button-"] {}`  
+❌`[style*='button-'] {}`  
 * Volg waar mogelijk de volgorde van de HTML in je CSS sheet
 * Werk van generiek naar specifiek
 * Maak zoveel mogelijk gebruik van de __[cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade)__ en __[inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/Inheritance)__, en gebruik __utility classes__ om onnodig herhaling van code te voorkomen (DRY)
