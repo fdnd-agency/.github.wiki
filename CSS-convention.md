@@ -35,10 +35,10 @@ button {
         --_color: var(--green-darkest);
     }
 }
-``
+```
 
 ### Rijk kleurenpalet met custom properties
-Door met custom properties variaties in hue en satuaration te definiëren, krijg je een rijke kleurenpalet, waarmee je de primary kleuren met meer variaties in de interface kan gebruiken. Hiermee kan je betere visuel hiërarchie creëren.
+Door met custom properties variaties in `hue` en `saturation` te definiëren, krijg je een rijke kleurenpalet, waarmee je de primary kleuren met meer variaties in de interface kan gebruiken. Hiermee kan je betere visuel hiërarchie creëren.
 
 **Voorbeeld:**  
 ```css
