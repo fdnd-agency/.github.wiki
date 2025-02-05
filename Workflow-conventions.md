@@ -34,9 +34,16 @@ Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit
 **Example:**   
 `feat: A new feature ✨`
 
+### Reference issues in commits
+
+> Adding #issue-number in your commit message links the commit to that issue for easy reference
+
+Bron: [Mastering commit messages](https://dev.to/itxshakil/commit-like-a-pro-a-beginners-guide-to-conventional-commits-34c3#bonus-tips-mastering-commit-message-references)
+
 ### Bronnen
 * [Automating Versioning and Releases Using Semantic Release](https://medium.com/agoda-engineering/automating-versioning-and-releases-using-semantic-release-6ed355ede742) 
 * [use gitmoji in commit messages](https://gitmoji.dev/)  
+* [](https://dev.to/itxshakil/commit-like-a-pro-a-beginners-guide-to-conventional-commits-34c3)
 
 ## Semantic versioning (🏗️ work in progress)
 1. MAJOR version is incremented when you make any breaking change
