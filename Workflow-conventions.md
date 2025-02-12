@@ -29,6 +29,17 @@ Conventional commit is a specification, a set of rules that have to be followed 
 `test: Adding missing or correcting existing tests`  
 `chore: Changes to the build process or auxiliary tools and libraries such as documentation generation`  
 
+**A few examples for Frontend changes (source: [stakoverflow](https://stackoverflow.com/questions/67225119/do-new-features-updates-design-use-feat-in-semantic-commit-message-convention))**  
+what you changed | commit type
+-- | --
+you added html/css for a page footer | feat
+you fixed a css glitch in IE6 (lol) | fix
+you added a link to the footer | feat
+you linted your css and fixed indentation issues and missing semicolons | style
+you optimized css animations for higher framerates | perf
+you added a print style | feat
+you ported existing css and chose to use SASS from now on | refactor
+
 Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit strategy as a visual add-on for conventions commits 😍
 
 **Example:**   
