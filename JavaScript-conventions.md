@@ -2,7 +2,8 @@
 * 1 tab – voor indentation.
 * Single quotes voor strings
 * Geen ongebruikte variabelen of functies
-* Gebruik veel comments
+* Gebruik waar nodig  comments
+* Vermijd het gebruik van semicolons aan het einde van een code regel
 * Gebruik een vaste indeling van code per [scope](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/README.md) en maak daarbij gebruik van het JavaScript principe [hoisting](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/ch5.md#when-can-i-use-a-variable):
 
 #### preferred coding style
