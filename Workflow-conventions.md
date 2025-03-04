@@ -8,6 +8,13 @@ _"Have you ever wondered what makes a good README? The kind that stands out, dra
 
 [How to write a perfect readme for your GitHub project](https://dev.to/mfts/how-to-write-a-perfect-readme-for-your-github-project-59f2)
 
+## Branching strategy
+At FDND we use [The Git Flow workflow](https://www.gitkraken.com/learn/git/git-flow#the-git-flow-workflow) as a branching strategy.
+
+![image](https://github.com/user-attachments/assets/87528da1-2f64-4061-8a04-6949483a8933)
+
+Bron: https://www.gitkraken.com/learn/git/git-flow#the-git-flow-workflow
+
 ## Commit strategy
 
 ### Commit early and often, push once a day 
@@ -60,7 +67,6 @@ Bron: [Mastering commit messages](https://dev.to/itxshakil/commit-like-a-pro-a-b
 1. MAJOR version is incremented when you make any breaking change
 2. MINOR version is incremented when you add a new feature/functionality
 3. PATCH version is incremented when you make bug fixes
-
 
 ## Pull Request
 * Write small PR's
