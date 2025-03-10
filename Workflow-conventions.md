@@ -11,7 +11,7 @@ _"Have you ever wondered what makes a good README? The kind that stands out, dra
 ## Branching strategy
 At FDND we use [The Git Flow workflow](https://www.gitkraken.com/learn/git/git-flow#the-git-flow-workflow) as a branching strategy.
 
-![image](https://github.com/user-attachments/assets/87528da1-2f64-4061-8a04-6949483a8933)
+![Git Flow workflow visualized](https://www.gitkraken.com/wp-content/uploads/2021/03/git-flow-4.svg)
 
 Bron: https://www.gitkraken.com/learn/git/git-flow#the-git-flow-workflow
 
