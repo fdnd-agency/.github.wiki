@@ -15,6 +15,16 @@ At FDND we use [The Git Flow workflow](https://www.gitkraken.com/learn/git/git-f
 
 Bron: https://www.gitkraken.com/learn/git/git-flow#the-git-flow-workflow
 
+### Pruning unwanted branches
+
+1. Tag the unwanted branch: ```git tag archive/sprintjuly2010 sprintjuly2010```
+2. Delete the branch: ```git branch -d sprintjuly2010```
+3. Push the branch deletion to origin: ```git push origin :sprintjuly2010```
+4. Push the new tag to origin: ```git push --tags```
+5. Restore a deleted branch from a tag: ```git checkout -b sprintjuly2010 archive/sprintjuly2010```
+
+
+
 ## Commit strategy
 
 ### Commit early and often, push once a day 
@@ -112,4 +122,5 @@ All notable changes to this project will be documented in this file.
 - Introduced a search bar feature.
 
 ```
+
 
