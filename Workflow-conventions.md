@@ -8,10 +8,10 @@ _"Have you ever wondered what makes a good README? The kind that stands out, dra
 
 [How to write a perfect readme for your GitHub project](https://dev.to/mfts/how-to-write-a-perfect-readme-for-your-github-project-59f2)
 
-## Branching strategy
+## Branching strategy & Pull request
 At FDND we use [The Git Flow workflow](https://www.gitkraken.com/learn/git/git-flow#the-git-flow-workflow) as a branching strategy.
 
-Hier staat de [Pull Request](https://github.com/fdnd-agency/.github/blob/main/pull_request_template.md) template die we gebruiken.
+[Pull Request template](https://github.com/fdnd-agency/.github/blob/main/pull_request_template.md)
 
 ![Git Flow workflow visualized](https://www.gitkraken.com/wp-content/uploads/2021/03/git-flow-4.svg)
 
