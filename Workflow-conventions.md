@@ -35,11 +35,10 @@ _"Committing often is very useful. It’s useful to commit every time you write 
 
 [Commit early and often, push once (a day)](https://programmingduck.com/articles/version-control-commit-early-push-once)
 
-**Bron:**  
-At FDND Agency, because of Semantic Versioning, we use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/).
-Conventional commit is a specification, a set of rules that have to be followed when writing commit messages.
+### Conventional Commits  
+At FDND Agency, because of Semantic Versioning, we use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/). Conventional commit is a specification, a set of rules that have to be followed when writing commit messages.
 
-**Examples:**  
+**Keywords:**  
 `feat: A new feature`  
 `fix: A bug, style or layout fix`  
 `docs: Documentation only changes`  
