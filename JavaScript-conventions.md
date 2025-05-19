@@ -1,12 +1,11 @@
 ### Generic
-* 1 tab – voor indentation.
-* Single quotes voor strings
-* Geen ongebruikte variabelen of functies
-* Gebruik waar nodig  comments
-* Vermijd het gebruik van semicolons aan het einde van een code regel
+* 1 tab – for indentation.
+* Single quotes for strings
+* Use comments to explain complicated code
+* Don't use semi colons at the end of a line
 
 ### Preferred coding style
-Gebruik een vaste indeling van code per [scope](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/README.md) en maak daarbij gebruik van het JavaScript principe [hoisting](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/ch5.md#when-can-i-use-a-variable):
+Use a consistent structure for  code for each [scope](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/README.md) taking advantage of the JavaScript principle [hoisting](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/ch5.md#when-can-i-use-a-variable):
 
 ```js
 // 1. declare all variables for the specific scope
