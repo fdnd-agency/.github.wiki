@@ -43,9 +43,9 @@ Conventional commit is a specification, a set of rules that have to be followed 
 `feat: A new feature`  
 `fix: A bug, style or layout fix`  
 `docs: Documentation only changes`  
-`style: Changes that do not affect the meaning of the code but affect the code-style, formatting of the source, adding an extra tab or newline to make code more readable. Writing some comments etc.`
-`refactor: A code change that neither fixes a bug nor adds a feature`  
-`perf: A code change that improves performance`  
+`style: Changes that do not affect the working of the code but affect readability. Formatting source, adding an extra tab or newline to make code more readable, writing comments etc.`
+`refactor: A code change that neither fixes a bug nor adds a feature but improves structure or readability`  
+`perf: A code change that improves performance`
 `test: Adding missing or correcting existing tests`  
 `chore: Changes to the build process or auxiliary tools and libraries such as documentation generation`  
 
