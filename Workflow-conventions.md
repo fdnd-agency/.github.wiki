@@ -30,21 +30,13 @@ If you want to restore archived code use the following command:
 
 ## Commits
 
-### Committing strategy
-> Committing often is very useful. It’s useful to commit every time you write code that you want to keep. You can even use temporary commits with messages such as "wip" (work in progress)." - [Version Control](https://programmingduck.com/articles/version-control-commit-early-push-once)
+We embrace a certain way of writing commits, we use conventional commits, optional gitmojis and mandatory referencing of the linked issue. These practices are described below.
 
-Commit early and often, push once (a day)
+### Committing strategy
+> Committing often is very useful. It’s useful to commit every time you write code that you want to keep. You can even use temporary commits with messages such as "wip" (work in progress)." - [Version Control Tips door Spyros Argalias](https://programmingduck.com/articles/version-control-commit-early-push-once)
 
 ### Conventional Commits  
 At FDND Agency, because of Semantic Versioning, we use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/). Conventional commit is a specification, a set of rules that have to be followed when writing commit messages.
-
-### Reference issues in commits
-Add the corresponding #issue-number to your commit messages for easy reference.
-
-### Gitmoji
-Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit strategy as a visual add-on for conventions commits 😍
-
-The commit message should be structured as follows: `<type>[optional scope]: <description> [optional gitmoji] <issue-number>`
 
 #### Allowed Commit types
 - `build: ...` Changes that affect the build system or external dependencies
@@ -57,6 +49,14 @@ The commit message should be structured as follows: `<type>[optional scope]: <de
 - `refactor: ...` A code change that neither fixes a bug nor adds a feature but improves structure or readability
 - `style: ...` Changes that affect readability but not the working of the code (source formatting, adding tabs or newline)
 - `test: ...` Adding missing or correcting existing tests
+
+### Reference issues in commits
+Add the corresponding #issue-number to your commit messages for easy reference.
+
+### Gitmoji
+Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit strategy as a visual add-on for conventions commits 😍
+
+The commit message should be structured as follows: `<type>[optional scope]: <description> [optional gitmoji] <issue-number>`
 
 #### Examples
 
