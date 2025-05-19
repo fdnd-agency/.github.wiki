@@ -11,7 +11,7 @@
 * Use kebab-case in naming classes en id's
 
 ### CSS Nesting
-Use CSS nesting for more compact code. Use [POSTCSS](https://rodneylab.com/sveltekit-postcss-tutorial/#lipstick-sveltekit-postcss-tutorial-the-css-future-now) to convert nested CSS to flat CSS, since there is no fallback.
+Use CSS nesting for more compact code. Always use [PostCSS](https://rodneylab.com/sveltekit-postcss-tutorial/#lipstick-sveltekit-postcss-tutorial-the-css-future-now) to convert nested CSS to flat CSS, since there is no fallback for CSS Nesting.
 
 
 ### Pseudo-Private Custom Properties
