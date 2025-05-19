@@ -8,10 +8,8 @@ _"Have you ever wondered what makes a good README? The kind that stands out, dra
 
 [How to write a perfect readme for your GitHub project](https://dev.to/mfts/how-to-write-a-perfect-readme-for-your-github-project-59f2)
 
-## Branching strategy & Pull request
+## Branching strategy
 At FDND we use [The Git Flow workflow](https://www.gitkraken.com/learn/git/git-flow#the-git-flow-workflow) as a branching strategy.
-
-[Pull Request template](https://github.com/fdnd-agency/.github/blob/main/pull_request_template.md)
 
 ![Git Flow workflow visualized](https://www.gitkraken.com/wp-content/uploads/2021/03/git-flow-4.svg)
 
@@ -29,8 +27,6 @@ We like to keep an archive of code written in the past. Using GitHub tags we can
 If you want to restore archived code use the following command:
 
 1. Restore a deleted branch from a tag: ```git checkout -b sprintjuly2010 archive/sprintjuly2010```
-
-
 
 ## Commit strategy
 
@@ -74,6 +70,10 @@ Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit
 > Adding #issue-number in your commit message links the commit to that issue for easy reference
 
 Bron: [Mastering commit messages](https://dev.to/itxshakil/commit-like-a-pro-a-beginners-guide-to-conventional-commits-34c3#bonus-tips-mastering-commit-message-references)
+
+## Pull request
+
+[Pull Request template](https://github.com/fdnd-agency/.github/blob/main/pull_request_template.md)
 
 ### Bronnen
 * [Automating Versioning and Releases Using Semantic Release](https://medium.com/agoda-engineering/automating-versioning-and-releases-using-semantic-release-6ed355ede742) 
