@@ -5,7 +5,7 @@
 * Take advantage of the __[cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade)__ and __[inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/Inheritance)__, and use __utility classes__ to prevent code repetition (DRY)
 * Use kebab-case in naming classes en id's
 
-### Use single quotes in `content`: 
+### Use single quotes in `content` 
 
 ✅ `[style*="button-"] {}`  
 ❌ `[style*='button-'] {}` 
