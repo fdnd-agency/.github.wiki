@@ -38,7 +38,8 @@ _"Committing often is very useful. It’s useful to commit every time you write 
 ### Conventional Commits  
 At FDND Agency, because of Semantic Versioning, we use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/). Conventional commit is a specification, a set of rules that have to be followed when writing commit messages.
 
-#### Commit types 
+#### Allowed Commit types
+- `build: ...`
 - `feat: Implementing a new feature`  
 - `fix: A bug, style or layout fix`  
 - `docs: Documentation only changes`  
