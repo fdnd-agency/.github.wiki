@@ -54,14 +54,14 @@ The commit message should be structured as follows: `<type>[optional scope]: <de
 
 #### Examples
 
-A few examples for Frontend changes (source: [stakoverflow](https://stackoverflow.com/questions/67225119/do-new-features-updates-design-use-feat-in-semantic-commit-message-convention))**  
+A few examples for Frontend changes (source: [stackoverflow](https://stackoverflow.com/questions/67225119/do-new-features-updates-design-use-feat-in-semantic-commit-message-convention))**  
 what you changed | commit type
 -- | --
 you added html/css for a page footer | feat
 you fixed a css glitch in IE6 (lol) | fix
 you added a link to the footer | feat
 you linted your css and fixed indentation issues and missing semicolons | style
-you optimized css animations for higher framerates | perf
+you optimized css animations for higher frame rates | perf
 you added a print style | feat
 you ported existing css and chose to use SASS from now on | refactor
 
