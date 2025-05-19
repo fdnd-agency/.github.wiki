@@ -15,7 +15,9 @@ Use CSS nesting for more compact code. Always use [PostCSS](https://rodneylab.co
 
 
 ### Pseudo-Private Custom Properties
-Make smart use of  __[pseudo-private custom properties](https://lea.verou.me/blog/2021/10/custom-properties-with-defaults/)__ for more compact and modular code. Tip; combine it with CSS nesting for even more compact code!
+Make smart use of  __[pseudo-private custom properties](https://lea.verou.me/blog/2021/10/custom-properties-with-defaults/)__ for more compact and modular code. 
+
+Tip; combine it with CSS nesting for even more compact code!
 
 **Example:**  
 ```css
