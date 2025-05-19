@@ -30,7 +30,7 @@ If you want to restore archived code use the following command:
 
 ## Commits
 
-We embrace a certain way of writing commits, we use conventional commits, optional gitmojis and mandatory referencing of the linked issue. These practices are described below.
+We embrace a certain way of writing commits, we use conventional commits, optional gitmojis and mandatory referencing of the linked issue. The commit message should be structured as follows: `<type>[optional scope]: <description> [optional gitmoji] <issue-number>`.
 
 ### Committing strategy
 > Committing often is very useful. It’s useful to commit every time you write code that you want to keep. You can even use temporary commits with messages such as "wip" (work in progress)." - [Version Control Tips door Spyros Argalias](https://programmingduck.com/articles/version-control-commit-early-push-once)
@@ -55,8 +55,6 @@ Add the corresponding #issue-number to your commit messages for easy reference.
 
 ### Gitmoji
 Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit strategy as a visual add-on for conventions commits 😍
-
-The commit message should be structured as follows: `<type>[optional scope]: <description> [optional gitmoji] <issue-number>`
 
 #### Examples
 
