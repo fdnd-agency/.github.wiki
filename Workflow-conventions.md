@@ -27,6 +27,7 @@ We like to keep an archive of code written in the past. Using GitHub tags we can
 4. Push the new tag to origin: ```git push --tags```
 
 If you want to restore archived code use the following command:
+
 1. Restore a deleted branch from a tag: ```git checkout -b sprintjuly2010 archive/sprintjuly2010```
 
 
