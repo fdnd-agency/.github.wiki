@@ -1,21 +1,19 @@
-## Algemene CSS conventions
-* 1 tab – voor indentation.
-* Gebruik single quotes in `content`: 
+### Generic 
+* 1 tab – for indentation.
+* Use single quotes in `content`: 
 ```html
 ✅`[style*="button-"] {}`  
 ❌`[style*='button-'] {}`  
 ```
-* Volg waar mogelijk de volgorde van de HTML in je CSS sheet
-* Werk van generiek naar specifiek
-* Maak zoveel mogelijk gebruik van de __[cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade)__ en __[inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/Inheritance)__, en gebruik __utility classes__ om onnodig herhaling van code te voorkomen (DRY)
-* gebruik kebab-case voor de naamgeving van classes en id's
-
-## Custom properties
+* Follow HTML order in CSS
+* Structure your code from generic to specific
+* Take advantage of the __[cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade)__ and __[inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/Inheritance)__, and use __utility classes__ to prevent code repetition (DRY)
+* Use kebab-case in naming classes en id's
 
 ### Pseudo-Private Custom Properties
-Maak slim gebruik van __[pseudo-private custom properties](https://lea.verou.me/blog/2021/10/custom-properties-with-defaults/)__ voor compactere en moduliare code.
+Make smart use of  __[pseudo-private custom properties](https://lea.verou.me/blog/2021/10/custom-properties-with-defaults/)__ for more compact and modular code.
 
-**Voorbeeld:**  
+**Example:**  
 ```css
 button {
     --_opacity: 1;
@@ -37,10 +35,10 @@ button {
 }
 ```
 
-### Rijk kleurenpalet met custom properties
-Door met custom properties variaties in `hue` en `saturation` te definiëren, krijg je een rijke kleurenpalet, waarmee je de primary kleuren met meer variaties in de interface kan gebruiken. Hiermee kan je betere visuel hiërarchie creëren.
+### Create a rich dynamic color palet with custom properties
+By defining variations in `hue` and `saturation` with custom properties, you get a rich color palette, allowing you to use the primary colors with more variations in the interface. This allows you to create better visual hierarchy.
 
-**Voorbeeld:**  
+**Example:**  
 ```css
 /* Base HSL values */
     --red-h: 359;
@@ -82,4 +80,4 @@ Door met custom properties variaties in `hue` en `saturation` te definiëren, kr
 ```
 
 ## Responsive
-* gebruik __[container queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries)__ voor __width-based breakpoints__, gebruik __[media queries](https://css-tricks.com/a-complete-guide-to-css-media-queries/)__ voor de rest (type, user-preferences, color, etc)
+* Use __[container queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries)__ for __width-based breakpoints__, use __[media queries](https://css-tricks.com/a-complete-guide-to-css-media-queries/)__ for the rest (type, user-preferences, color, etc)
