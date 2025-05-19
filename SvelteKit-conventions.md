@@ -22,7 +22,7 @@
 ## Componenten
 * Gebruik `object destructuring` om je template code clean te houden
 * Geef alleen benodigde data door aan componenten
-* Vermijd het te diep nesten van componenten (3 levels max?)
+* Vermijd het te diep nesten van componenten (3 levels max)
 * Gebruik betekenisvolle namen voor componenten / functions / variables / css classes
 
 * `+page.svelte` components geen losse HTML, maar deel de code op in logische componenten, bijvoorbeeld:
