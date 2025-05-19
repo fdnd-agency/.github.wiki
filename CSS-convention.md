@@ -10,8 +10,12 @@
 * Take advantage of the __[cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade)__ and __[inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/Inheritance)__, and use __utility classes__ to prevent code repetition (DRY)
 * Use kebab-case in naming classes en id's
 
+### CSS Nesting
+Use CSS nesting for more compact code. Use[POSTCSS](https://rodneylab.com/sveltekit-postcss-tutorial/#lipstick-sveltekit-postcss-tutorial-the-css-future-now) to convert nested CSS to flat CSS, since there is no fallback.
+
+
 ### Pseudo-Private Custom Properties
-Make smart use of  __[pseudo-private custom properties](https://lea.verou.me/blog/2021/10/custom-properties-with-defaults/)__ for more compact and modular code.
+Make smart use of  __[pseudo-private custom properties](https://lea.verou.me/blog/2021/10/custom-properties-with-defaults/)__ for more compact and modular code. Tip; combine it with CSS nesting for even more compact code!
 
 **Example:**  
 ```css
