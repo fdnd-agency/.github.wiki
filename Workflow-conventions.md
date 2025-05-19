@@ -38,17 +38,19 @@ _"Committing often is very useful. It’s useful to commit every time you write 
 ### Conventional Commits  
 At FDND Agency, because of Semantic Versioning, we use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/). Conventional commit is a specification, a set of rules that have to be followed when writing commit messages.
 
-**Keywords:**  
-`feat: A new feature`  
-`fix: A bug, style or layout fix`  
-`docs: Documentation only changes`  
-`style: Changes that do not affect the working of the code but affect readability. Formatting source, adding an extra tab or newline to make code more readable, writing comments etc.`
-`refactor: A code change that neither fixes a bug nor adds a feature but improves structure or readability`  
-`perf: A code change that improves performance`
-`test: Adding missing or correcting existing tests`  
-`chore: Changes to the build process or auxiliary tools and libraries such as documentation generation`  
+#### Commit types 
+- `feat: Implementing a new feature`  
+- `fix: A bug, style or layout fix`  
+- `docs: Documentation only changes`  
+- `style: Changes that affect readability but not the working of the code (source formatting, adding tabs or newline)`
+- `refactor: A code change that neither fixes a bug nor adds a feature but improves structure or readability`  
+- `perf: A code change that improves performance`
+- `test: Adding missing or correcting existing tests`  
+- `chore: Changes to the build process or auxiliary tools and libraries such as documentation generation`  
 
-**A few examples for Frontend changes (source: [stakoverflow](https://stackoverflow.com/questions/67225119/do-new-features-updates-design-use-feat-in-semantic-commit-message-convention))**  
+#### Examples
+
+A few examples for Frontend changes (source: [stakoverflow](https://stackoverflow.com/questions/67225119/do-new-features-updates-design-use-feat-in-semantic-commit-message-convention))**  
 what you changed | commit type
 -- | --
 you added html/css for a page footer | feat
