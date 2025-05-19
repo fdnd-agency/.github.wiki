@@ -54,16 +54,12 @@ The commit message should be structured as follows: `<type>[optional scope]: <de
 
 #### Examples
 
-A few examples for Frontend changes (source: [stackoverflow](https://stackoverflow.com/questions/67225119/do-new-features-updates-design-use-feat-in-semantic-commit-message-convention))**  
-what you changed | commit type
--- | --
-you added html/css for a page footer | feat
-you fixed a css glitch in IE6 (lol) | fix
-you added a link to the footer | feat
-you linted your css and fixed indentation issues and missing semicolons | style
-you optimized css animations for higher frame rates | perf
-you added a print style | feat
-you ported existing css and chose to use SASS from now on | refactor
+A few examples for Frontend changes from our very own agency
+
+- [refactor: Deduplicated marker popup creation to helper function 🧑‍💻](https://github.com/fdnd-agency/atlas4045/commit/f759aa484002c83896e3c86eae80503e50d3c731)
+- [style: Formatting toegepast in src bestanden #91](https://github.com/fdnd-agency/toolgankelijk/commit/a0db5ce2e8288dcaa8ae5c266063c785e43970f4)
+- [feat: animals uit de database worden nu opgehaald en weergegeven in de dropdown #213](https://github.com/fdnd-agency/tumimundo/commit/849984b90c3c731b8cc740bc3d3968fe182486b6)
+- [fix: header font maat veranderd 🐛 #394](https://github.com/fdnd-agency/biebinbloei.nl/commit/6dd1bb24d362676141482ee49351a30ef7fd8002)
 
 Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit strategy as a visual add-on for conventions commits 😍
 
