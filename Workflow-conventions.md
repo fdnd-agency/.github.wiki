@@ -71,10 +71,6 @@ Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit
 
 Bron: [Mastering commit messages](https://dev.to/itxshakil/commit-like-a-pro-a-beginners-guide-to-conventional-commits-34c3#bonus-tips-mastering-commit-message-references)
 
-## Pull request
-
-[Pull Request template](https://github.com/fdnd-agency/.github/blob/main/pull_request_template.md)
-
 ### Bronnen
 * [Automating Versioning and Releases Using Semantic Release](https://medium.com/agoda-engineering/automating-versioning-and-releases-using-semantic-release-6ed355ede742) 
 * [use gitmoji in commit messages](https://gitmoji.dev/)  
@@ -86,6 +82,11 @@ Bron: [Mastering commit messages](https://dev.to/itxshakil/commit-like-a-pro-a-b
 3. PATCH version is incremented when you make bug fixes
 
 ## Pull Request
+
+We use a [pull Request template](https://github.com/fdnd-agency/.github/blob/main/pull_request_template.md) which you automagically get when creating a PR in one of our repositories.
+
+Please make sure you follow the following rules:
+
 * Write small PR's
 * Review your own PR first
 * Provide context and guidance
