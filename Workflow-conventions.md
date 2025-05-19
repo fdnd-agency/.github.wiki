@@ -38,10 +38,12 @@ _"Committing often is very useful. It’s useful to commit every time you write 
 ### Conventional Commits  
 At FDND Agency, because of Semantic Versioning, we use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/). Conventional commit is a specification, a set of rules that have to be followed when writing commit messages.
 
+The commit message should be structured as follows: `<type>[optional scope]: <description>`
+
 #### Allowed Commit types
-- `build: ...` Work done for a specific build
+- `build: ...` Changes that affect the build system or external dependencies
 - `chore: ...` Changes to the build process or auxiliary tools and libraries such as documentation generation
-- `ci: ...` Changes to a GitHub action, `netlify.toml` or other script meant for continuous integration
+- `ci: ...` Changes to CI configuration files and scripts (GitHub Actions, `netlify.toml`)
 - `docs: ...` Changes to documentation, eg: `Readme.md`, `Handover.md` or Figma files or design rationale in the Wiki
 - `feat: ...` Implementing a new feature
 - `fix: ...` Fix for a bug, style or layout issue  
