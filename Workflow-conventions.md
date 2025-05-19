@@ -17,13 +17,17 @@ At FDND we use [The Git Flow workflow](https://www.gitkraken.com/learn/git/git-f
 
 Bron: https://www.gitkraken.com/learn/git/git-flow#the-git-flow-workflow
 
-### Pruning unwanted branches
+### Archiving branches
 
-1. Tag the unwanted branch: ```git tag archive/sprintjuly2010 sprintjuly2010```
+We like to keep an archive of code written in the past. Using GitHub tags we can archive code that we can restore whenever we need it but move it out of our branching strategy. To archive a branch use the following steps:
+
+1. Tag the branch to be archived: ```git tag archive/sprintjuly2010 sprintjuly2010```
 2. Delete the branch: ```git branch -d sprintjuly2010```
 3. Push the branch deletion to origin: ```git push origin :sprintjuly2010```
 4. Push the new tag to origin: ```git push --tags```
-5. Restore a deleted branch from a tag: ```git checkout -b sprintjuly2010 archive/sprintjuly2010```
+
+If you want to restore archived code use the following command:
+1. Restore a deleted branch from a tag: ```git checkout -b sprintjuly2010 archive/sprintjuly2010```
 
 
 
