@@ -39,7 +39,7 @@ For some properties, you need to open a dropdown menu first, while others show t
 Once you click the icon, the variables are displayed in the order of the collections you’ve created.  
 > ⚠️ **Note:** If a property has a variable assigned to it, this is indicated by a **darker background**.
 
-## Styles
+### Styles
 
 In addition to variables, Figma also has **styles**.  
 Styles can be applied in the form of:
@@ -59,3 +59,25 @@ For example, you can store `font-size` as a **number** or `font-family` as a **s
 
 ![Image](https://github.com/user-attachments/assets/3313dd3b-8ee6-497b-bc6a-6e11592ea761)  
 ^^ This is an example of how styles can be applied. The colors shown here follow the **CSS convention using HSL values**.
+
+## Different pages for content, components, inspiration
+![Image](https://github.com/user-attachments/assets/22434795-8d5c-4619-b7d5-1a72574b221e)
+
+It might be useful to place the **content**, **components**, and **inspiration** on separate pages, so everything isn’t in one single file.  
+This helps keep things more organized, since the website content and components are quite distinct from each other.
+
+Below is an example of what can be included on each of these pages:
+
+### Content:
+This is where the design and wireflow of the website will be placed.  
+The components created on the components page can be added here through the assets library.
+
+### Components:
+This is where all components used on the content (website) page are stored.  
+It might also be helpful to structure them following **Atomic Design** principles with clear section headers.  
+This brings the Figma design and code closer together, improving clarity and making the development phase easier.
+
+### Inspiration:
+All brainstorming ideas, cool websites, and moodboards can go here.  
+It may also be useful to include wireframe sketches here—but make sure to clearly label which iteration they belong to, using a title and/or date.
+
