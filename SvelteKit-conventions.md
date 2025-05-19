@@ -7,15 +7,18 @@
 
 ```JavaScript
 <script>
-	export let data;
-	import { HeroSlider, SlideCards, Agenda, HomeCampus, HomePartners } from '$lib/index.js';
+  import { HeroSlider, SlideCards, Agenda, HomeCampus, HomePartners } from '$lib/index.js'
+  
+  export let data
+
+  const { hero, slides, campus, agenda, partners } = data
 </script>
 
-<HeroSlider {data} />
-<SlideCards {data} />
-<HomeCampus {data} />
-<Agenda {data} />
-<HomePartners {data} />
+<HeroSlider {hero} />
+<SlideCards {slides} />
+<HomeCampus {campus} />
+<Agenda {agenda} />
+<HomePartners {partners} />
 
 ```
 
