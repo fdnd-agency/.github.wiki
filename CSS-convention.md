@@ -2,8 +2,8 @@
 * 1 tab – for indentation.
 * Use single quotes in `content`: 
 ```html
-✅`[style*="button-"] {}`  
-❌`[style*='button-'] {}`  
+✅ `[style*="button-"] {}`  
+❌ `[style*='button-'] {}`  
 ```
 * Follow HTML order in CSS
 * Structure your code from generic to specific
