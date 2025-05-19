@@ -28,17 +28,23 @@ If you want to restore archived code use the following command:
 
 1. Restore a deleted branch from a tag: ```git checkout -b sprintjuly2010 archive/sprintjuly2010```
 
-## Commit strategy
+## Commits
 
-### Commit early and often, push once a day 
-_"Committing often is very useful. It’s useful to commit every time you write code that you want to keep. You can even use temporary commits with messages such as "wip" (work in progress)."_
+### Committing strategy
+> Committing often is very useful. It’s useful to commit every time you write code that you want to keep. You can even use temporary commits with messages such as "wip" (work in progress)." - [Version Control](https://programmingduck.com/articles/version-control-commit-early-push-once)
 
-[Commit early and often, push once (a day)](https://programmingduck.com/articles/version-control-commit-early-push-once)
+Commit early and often, push once (a day)
 
 ### Conventional Commits  
 At FDND Agency, because of Semantic Versioning, we use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/). Conventional commit is a specification, a set of rules that have to be followed when writing commit messages.
 
-The commit message should be structured as follows: `<type>[optional scope]: <description>`
+### Reference issues in commits
+Add the corresponding #issue-number to your commit messages for easy reference.
+
+### Gitmoji
+Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit strategy as a visual add-on for conventions commits 😍
+
+The commit message should be structured as follows: `<type>[optional scope]: <description> [optional gitmoji] <issue-number>`
 
 #### Allowed Commit types
 - `build: ...` Changes that affect the build system or external dependencies
@@ -61,14 +67,8 @@ A few examples for Frontend changes from our very own agency
 - [feat: animals uit de database worden nu opgehaald en weergegeven in de dropdown #213](https://github.com/fdnd-agency/tumimundo/commit/849984b90c3c731b8cc740bc3d3968fe182486b6)
 - [fix: header font maat veranderd 🐛 #394](https://github.com/fdnd-agency/biebinbloei.nl/commit/6dd1bb24d362676141482ee49351a30ef7fd8002)
 
-Optionally use the [use gitmoji in commit messages](https://gitmoji.dev/) commit strategy as a visual add-on for conventions commits 😍
 
-**Example:**   
-`feat: A new feature ✨`
 
-### Reference issues in commits
-
-> Adding #issue-number in your commit message links the commit to that issue for easy reference
 
 Bron: [Mastering commit messages](https://dev.to/itxshakil/commit-like-a-pro-a-beginners-guide-to-conventional-commits-34c3#bonus-tips-mastering-commit-message-references)
 
