@@ -7,7 +7,7 @@
 
 ## Design strategies
 
-### Design ❤️ Development in Design Systems
+### Design and Development collaborate in Design Systems
 > When working on design systems designers and developers should work closely on naming design tokes. (~ Brad Frost)
 
 ## Figma
