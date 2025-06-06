@@ -1,4 +1,9 @@
 ## Figma
+
+### Explore in Figma, validate in the browser
+It would take a lot of work and time to design all possible variations of components in Figma, only design a couple of major breakpoints in Figma an continue designing in the browser. In other word use responsive css features to cover all breakpoints in between the major ones.
+
+
 ### Variables in Figma
 
 In Figma, you can add variables to your project in the form of a **color**, **number**, **string**, or **boolean**.
