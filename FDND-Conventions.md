@@ -1,6 +1,3 @@
-
-These are the conventions we use at FDND Agency when working on web projects. These conventions are subject to change.
-
 [FDND Conventions](https://github.com/fdnd-agency/.github/wiki/Conventions)
   - [Workflow](https://github.com/fdnd-agency/.github/wiki/Workflow-conventions)
   - [Code](https://github.com/fdnd-agency/.github/wiki/Code-conventions)
