@@ -9,4 +9,4 @@
   - [Figma](https://github.com/fdnd-agency/.github/wiki/Design#figma)
 
  
-<small>[About FDND](https://github.com/fdnd-agency/.github/wiki/About-FDND-Agency)</small>
+<p style="font-size:.8em">[About FDND](https://github.com/fdnd-agency/.github/wiki/About-FDND-Agency)</p>
