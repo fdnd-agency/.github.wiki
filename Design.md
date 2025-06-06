@@ -10,7 +10,7 @@
 ## Design strategies
 
 ### Design and Development collaborate in Design Systems
-> When working on design systems designers and developers should work closely on naming design tokes. (~ Brad Frost)
+> When working on design systems designers and developers should work closely on together on creating (and thus) naming design tokes. (~ Brad Frost)
 
 ### Explore in Figma, validate in the browser
 > It would take a lot of work and time to design all possible variations of components in Figma, only _explore_ a couple of major breakpoints in Figma an continue designing in the browser. In other word use responsive css features (`:has()`, `container queries`, `clamp()`, `auto-fit`, `anchor-position` etc ) to _validate_ all breakpoints in between the major ones. (~ Ahmed Shadeed)
