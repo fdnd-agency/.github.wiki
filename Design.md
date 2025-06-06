@@ -1,13 +1,19 @@
 ## On this page
+* [Design Strategies]()
 * [Figma](https://github.com/fdnd-agency/.github/wiki/Design#figma)
   * [Explore in Figma, validate in the browser](https://github.com/fdnd-agency/.github/wiki/Design#explore-in-figma-validate-in-the-browser)
   * [Variables in Figma](https://github.com/fdnd-agency/.github/wiki/Design#variables-in-figma)
   * [Different pages for content, components, inspiration](https://github.com/fdnd-agency/.github/wiki/Design#different-pages-for-content-components-inspiration)
 
+## Design strategies
+
+### Design ❤️ Development in Design Systems
+> When working on design systems designers and developers should work closely on naming design tokes. (~ Brad Frost)
+
 ## Figma
 
 ### Explore in Figma, validate in the browser
-It would take a lot of work and time to design all possible variations of components in Figma, only _explore_ a couple of major breakpoints in Figma an continue designing in the browser. In other word use responsive css features (`:has()`, `container queries`, `clamp()`, `auto-fit`, `anchor-position` etc ) to _validate_ all breakpoints in between the major ones.
+> It would take a lot of work and time to design all possible variations of components in Figma, only _explore_ a couple of major breakpoints in Figma an continue designing in the browser. In other word use responsive css features (`:has()`, `container queries`, `clamp()`, `auto-fit`, `anchor-position` etc ) to _validate_ all breakpoints in between the major ones. (~ Ahmed Shadeed)
 
 
 ### Variables in Figma
