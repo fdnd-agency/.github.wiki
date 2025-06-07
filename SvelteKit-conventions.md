@@ -9,7 +9,7 @@
 <script>
   import { HeroSlider, SlideCards, Agenda, HomeCampus, HomePartners } from '$lib/index.js'
   
-  export let data
+  let { data } = $props()
 
   const { hero, slides, campus, agenda, partners } = data
 </script>
