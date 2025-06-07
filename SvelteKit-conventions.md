@@ -3,7 +3,7 @@
 * Manipuleer waar mogelijk data op de server (in `+page.server.js`)
 
 ## Routes
-Een `+page.svelte` route page component is opgedeeld in componenten.  
+Een `+page.svelte` route / page component is opgedeeld in componenten.  
 Er wordt alleen eventueel data opgehaald en doorgestuurd aan de components.
 
 ```JavaScript
