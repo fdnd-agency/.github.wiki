@@ -7,6 +7,12 @@
   * [Variables in Figma](https://github.com/fdnd-agency/.github/wiki/Design#variables-in-figma)
   * [Different pages for content, components, inspiration](https://github.com/fdnd-agency/.github/wiki/Design#different-pages-for-content-components-inspiration)
 
+## UX Design best-practices
+
+> Laws of UX is a collection of best practices that designers can consider when building user interfaces.
+
+https://lawsofux.com/
+
 ## Design strategies
 
 ### Design and Development collaborate in Design Systems
